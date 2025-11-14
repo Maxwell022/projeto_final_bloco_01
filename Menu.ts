@@ -84,4 +84,9 @@ function keyPress(): void{
     readlinesync.prompt();
 }
 
+function cadastrarProdutosTeste(): void{
+
+}
+
+//cadastrarProdutosTeste();
 main();
