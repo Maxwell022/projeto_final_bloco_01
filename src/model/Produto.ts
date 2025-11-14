@@ -1,3 +1,5 @@
+import { Pc } from "./Pc";
+
 export abstract class Produto {
     
     private _id: number;
@@ -46,14 +48,6 @@ export abstract class Produto {
         this._marca = marca;
     }
 
-    public get estoque() {
-        return this._estoque;
-    }
-
-    public set estoque(estoque: number) {
-        this._estoque = estoque;
-    }
-
     abstract calcularDesconto(): number;
 
 
@@ -75,5 +69,14 @@ export abstract class Produto {
         console.log(`Preço: R$ ${this._preco.toFixed(2)}`);
         console.log(`Marca: ${this._marca}`);
         console.log(`Quantidade em Estoque: ${this._estoque}`);
+        
+        if (this instanceof Pc) {
+            const pc = this as Pc;
+            console.log(`   Processador: ${pc.processador}`);
+            console.log(`   Placa de Vídeo: ${pc.placaVideo}`);
+            console.log(`   Memória RAM: ${pc.memoriaRAM}GB`);
+            console.log(`   Fonte: ${pc.fonte}W`);
+            console.log(`   Placa Mãe: ${pc.placaMae}`);
+        }
     }
 }

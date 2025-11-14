@@ -64,7 +64,5 @@ export class Pc extends Produto{
         return 0.25
     }
 
-    public espec(): string {
-        return `Processador: ${this._processador}, GPU: ${this._placaVideo}, RAM: ${this._memoriaRAM}GB, Fonte: ${this._fonte}W, Placa Mãe: ${this._placaMae}`;
-    }
+
 }
